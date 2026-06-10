@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>地牢寻宝 - 双人迷宫</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🏰 地牢寻宝</h1>
+      <p class="subtitle">找完所有宝物后，谁捡到的多谁赢！</p>
+      <div class="scores">
+        <div class="score p1"><span class="label">玩家1</span><span id="score1">0</span></div>
+        <div class="score treasure-total">宝物 <span id="found">0</span> / <span id="total">0</span></div>
+        <div class="score p2"><span class="label">玩家2</span><span id="score2">0</span></div>
+      </div>
+    </header>
+
+    <main>
+      <canvas id="gameCanvas" width="780" height="780"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <div class="modal">
+          <h2 id="resultTitle">游戏结束</h2>
+          <p id="resultText"></p>
+          <button id="restartBtn">再玩一局</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="controls">
+      <div class="control-group">
+        <strong>玩家1</strong>：<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动
+      </div>
+      <div class="control-group">
+        <strong>玩家2</strong>：<kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> 移动
+      </div>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
